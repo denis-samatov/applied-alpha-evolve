@@ -9,7 +9,18 @@ OpenEvolve and the closed-source MetaEvolve — on circle packing, with Google's
 as a reported reference. Only the vendored OpenEvolve implementation is executable here;
 matched-budget scientific superiority is not independently established by this repository.
 
-[**Report**](report.pdf) | [**Slides**](slides.pdf)
+<p align="center">
+  <a href="report.pdf"><img alt="Study report" src="https://img.shields.io/badge/Study%20report-0F766E?style=for-the-badge" height="32"></a>
+  <a href="slides.pdf"><img alt="Talk slides" src="https://img.shields.io/badge/Talk%20slides-1D4ED8?style=for-the-badge" height="32"></a>
+  <a href="docs/experiment_acceptance.md"><img alt="Reproduction checklist" src="https://img.shields.io/badge/Reproduction%20checklist-6D28D9?style=for-the-badge" height="32"></a>
+</p>
+
+<details>
+<summary>Inspect the comparison or reproduce the software path</summary>
+
+For the historical comparison, start with the report’s circle-packing setup and check which framework produced each result. For a fresh run, use the vendored [OpenEvolve example](open_evolve/README.md) and report the model, budget, and seed. The [acceptance checklist](docs/experiment_acceptance.md) describes what a comparable rerun needs.
+
+</details>
 
 ## About the project
 
