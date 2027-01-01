@@ -1,14 +1,14 @@
 # Third-party offline test profile; install this checkout separately with --no-deps.
-openai>=1.0.0
-pyyaml>=6.0
+openai>=3.76.1
+pyyaml>=6.0.5
 numpy>=1.22.0
-tqdm>=4.64.0
+tqdm>=4.70.2
 flask
 pytest>=7.0.0
 black>=22.0.0
 isort>=5.10.0
-mypy>=0.950
+mypy>=2.5.0
 scipy
 build
-setuptools>=84.1.0
+setuptools>=84.2.1
 wheel

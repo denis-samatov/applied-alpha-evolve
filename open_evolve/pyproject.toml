@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=77.0.3", "wheel"]
+requires = ["setuptools>=84.2.1", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -13,10 +13,10 @@ authors = [
     {name = "codelion"}
 ]
 dependencies = [
-    "openai>=1.0.0",
-    "pyyaml>=6.0",
+    "openai>=3.76.1",
+    "pyyaml>=6.0.5",
     "numpy>=1.22.0",
-    "tqdm>=4.64.0",
+    "tqdm>=4.70.2",
     "flask",
 ]
 
@@ -25,7 +25,7 @@ dev = [
     "pytest>=7.0.0",
     "black>=22.0.0",
     "isort>=5.10.0",
-    "mypy>=0.950",
+    "mypy>=2.5.0",
 ]
 
 [tool.black]
